@@ -1,0 +1,55 @@
+# Arquivos e pastas do Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Binários e intermediários
+*.exe
+*.dll
+*.obj
+*.lib
+*.pdb
+*.ipch
+*.log
+*.cache
+*.db
+
+# Arquivos de build
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.buildlog
+*.sdf
+
+# Diretórios de build
+Debug/
+Release/
+x64/
+x86/
+build/
+out/
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+
+# Arquivos de sistema
+Thumbs.db
+Desktop.ini
+
+# Arquivos de configuração do CMake (se usar)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Arquivos gerados por pacotes
+*.ncb
+*.opensdf
+*.sbr
